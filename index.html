@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<!--        Nav         -->
+    <nav class="side-nav-menu " aria-hidden="true" id="sideNav">
+        <ul class="links list-unstyled px-3 d-flex flex-column gap-3 mt-3 ">
+            <li><a href="#" id="Search" class="text-white ">Search</a></li>
+            <li><a href="#" id="Categories" class="text-white ">Categories</a></li>
+            <li><a href="#" id="Areas" class="text-white ">Area</a></li>
+            <li><a href="#" id="Ingredients" class="text-white ">Ingredients</a></li>
+            <li><a href="#" id="Contact" class="text-white ">Contact</a></li>
+        </ul>
+
+    </nav>
+
+
+    <div id="startNav"
+        class="div d-flex flex-column justify-content-between align-items-center bg-white position-fixed top-0 bottom-0 start-0">
+        <div class="icon_holder mt-3">
+            <img src="./images/logo.png" alt="icon" class="img-fluid">
+        </div>
+        <button id="openNavBtn" class="btn btn-outline-primary m-3 text-black" aria-controls="sideNav"
+            aria-expanded="false">
+            <i class="fa fa-bars open-close-icon" aria-hidden="true"></i>
+        </button>
+
+        <button id="closeNavBtn" class="btn btn-link p-0 d-none" aria-label="Close menu">
+            <i class="fa fa-times open-close-icon text-black" aria-hidden="true"></i>
+        </button>
+
+        <div class="d-flex flex-column gap-1 mb-3">
+            <i class="fa-solid fa-globe"></i>
+            <i class="fa-solid fa-share-nodes"></i>
+        </div>
+
+    </div>
+
+
+    <!--     search form        -->
+    <div class="searchInputs d-none d-flex justify-content-center gap-3 my-5">
+        <input id="search_by_name" type="text" class="form-control w-25 bg-black text-white" id="formGroupExampleInput"
+            placeholder="Search By Name">
+        <input id="search_by_letter" type="text" class="form-control w-25 bg-black text-white" id="formGroupExampleInput"
+            placeholder="Search By First Letter" maxlength="1">
+    </div>
+
+    <div id="meals" class="container">
+        <div class="row myBody gx-3 gy-3">
+            <!-- <div class="col-md-3">
+               <div class="img_holder ">
+                <div class="content">
+                    <h2></h2>
+                      <p></p>
+                </div>
+               </div>
+            </div> -->
+        </div>
+    </div>
+
+<!--      contact form        -->
+   <div id="ContactForm" class="container my-5 d-none">
+    <form class="text-center">
+
+        <div class="row mb-3">
+            <div class="col-md-6 mb-2">
+                <input type="text" class="form-control" placeholder="Enter Your Name">
+            </div>
+            <div class="col-md-6 mb-2">
+                <input type="email" class="form-control" placeholder="Enter Your Email">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-6 mb-2">
+                <input type="text" class="form-control" placeholder="Enter Your Phone">
+            </div>
+            <div class="col-md-6 mb-2">
+                <input type="number" class="form-control" placeholder="Enter Your Age">
+            </div>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-md-6 mb-2">
+                <input type="password" class="form-control" placeholder="Enter Your Password">
+            </div>
+            <div class="col-md-6 mb-2">
+                <input type="password" class="form-control" placeholder="Repassword">
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-outline-danger px-4">Submit</button>
+    </form>
+</div>
+
+
+
+
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+body{
+    background-color: black;
+}
+a{
+    text-decoration: none;
+}
+.icon_holder{
+    width: 3.5rem;
+}
+.side-nav-menu{
+    background-color: black;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: -300px;
+    width: 12.5rem;
+    transition: left 0.45s ease;
+    overflow-y: auto;
+    z-index: 9999;
+}
+.links li {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.4s ease;
+}
+
+.links li.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#startNav{
+    margin-left: 0;
+    transition: margin-left 0.45s ease;
+    overflow-y: auto;
+    z-index: 9999;
+}
+.side-nav-menu.open {
+  left: 0;
+}
+#startNav.open{
+    margin-left: 12.5rem;
+}
+
+.img_holder .content {
+    inset: 0;
+    background-color: #f9f6f6ca;
+    opacity: 0;
+    transform: translatey(10%);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_holder:hover .content {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all .5s;
+}
